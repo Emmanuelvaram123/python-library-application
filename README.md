@@ -8,8 +8,10 @@ docker build -t bookimage book/ <br />
 docker build -t borrowimage borrow/ <br />
 docker build -t appimage . <br /> <br /> <br /> <br />
 
-Create one New Network
+Command to Create one New Network:
+====================================
 docker network create mynet <br /> <br /> <br /> <br />
+
 
 Commands to Create Docker containers for all services:
 ======================================================
